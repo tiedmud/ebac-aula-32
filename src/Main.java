@@ -10,7 +10,7 @@ public class Main {
 
         String url = "jdbc:mysql://localhost:3306/ebac?useSSL=false&serverTimezone=UTC";
         String user = "root";
-        String password = "Fresh$183091";
+        String password = "";
 
         /*try {
             Connection conn = DriverManager.getConnection(url, user, password);
